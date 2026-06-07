@@ -40,7 +40,7 @@ Here are some of the open-source libraries and systems I've developed:
 ### 🎓 Education & Languages
 
 *   **B.S. in Computer Science** — UNINASSAU (2019 – 2023)
-*   **Languages**: Portuguese (Native), English (Professional)
+*   **Languages**: English (Professional)
 
 ---
 
