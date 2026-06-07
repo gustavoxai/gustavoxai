@@ -10,10 +10,10 @@ Based in Brazil, I specialize in combining local model deployment (using framewo
 
 Here are some of the open-source libraries and systems I've developed:
 
-*   **[IFFunctionCall](https://github.com/yourusername/IFFunctionCall)**: An agentic function-calling method that leverages Instruction Following (IF) instead of native function calling (NF) to improve accuracy on models like **Gemma3, Qwen3, and Phi4** using vLLM.
-*   **[VisionJax](https://github.com/yourusername/VisionJax)**: A deep learning library built on **JAX and Flax (NNX)**. It is platform-agnostic, supporting CPU, GPU, and TPU training with strategies like **FSDP** and **DDP**.
-*   **[TimAx](https://github.com/yourusername/TimAx)**: A JAX and Flax (NNX) time-series forecasting library supporting modern architectures (such as Timer-XL, Time-MoE, iTransformer, and Patch-TST) with mixed-precision and TPU-accelerated training.
-*   **[LLM-Serve](https://github.com/yourusername/LLM-Serve)**: A unified abstraction and inference interface for popular LLM engines, including vLLM, SGLang, Ollama, OpenRouter, and OpenAI APIs.
+*   **IFFunctionCall**: An agentic function-calling method that leverages Instruction Following (IF) instead of native function calling (NF) to improve accuracy on models like **Gemma3, Qwen3, and Phi4** using vLLM.
+*   **VisionJax**: A deep learning library built on **JAX and Flax (NNX)**. It is platform-agnostic, supporting CPU, GPU, and TPU training with strategies like **FSDP** and **DDP**.
+*   **TimAx**: A JAX and Flax (NNX) time-series forecasting library supporting modern architectures (such as Timer-XL, Time-MoE, iTransformer, and Patch-TST) with mixed-precision and TPU-accelerated training.
+*   **LLM-Serve**: A unified abstraction and inference interface for popular LLM engines, including vLLM, SGLang, Ollama, OpenRouter, and OpenAI APIs.
 
 ---
 
@@ -46,5 +46,5 @@ Here are some of the open-source libraries and systems I've developed:
 
 ### 📬 Connect with Me
 
-*   **LinkedIn**: [Your LinkedIn Profile](https://linkedin.com/in/your-profile-url) <!-- Replace with your actual LinkedIn link -->
+*   **LinkedIn**: [Gustavo Henrique](https://www.linkedin.com/in/gustavo-henrique-3960ba316) <!-- Replace with your actual LinkedIn link -->
 *   **Email**: henriquebraz389@gmail.com
